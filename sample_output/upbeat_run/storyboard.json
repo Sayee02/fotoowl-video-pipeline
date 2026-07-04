@@ -1,0 +1,88 @@
+{
+  "title": "Event Reel",
+  "scenes": [
+    {
+      "scene_id": "scene_00",
+      "image_filename": "DSC_6805.jpg",
+      "start_time_seconds": 0.0,
+      "duration_seconds": 1.8,
+      "caption": "let's gooo!",
+      "transition_in": "dynamic",
+      "animation_note": "quick scale-bounce entrance"
+    },
+    {
+      "scene_id": "scene_01",
+      "image_filename": "DSC_6588.jpg",
+      "start_time_seconds": 1.8,
+      "duration_seconds": 1.8,
+      "caption": "party mode: on",
+      "transition_in": "dynamic",
+      "animation_note": "quick scale-bounce entrance"
+    },
+    {
+      "scene_id": "scene_02",
+      "image_filename": "DSC_7254.jpg",
+      "start_time_seconds": 3.6,
+      "duration_seconds": 1.8,
+      "caption": "here for it",
+      "transition_in": "dynamic",
+      "animation_note": "quick scale-bounce entrance"
+    },
+    {
+      "scene_id": "scene_03",
+      "image_filename": "DSC_6701.jpg",
+      "start_time_seconds": 5.4,
+      "duration_seconds": 1.8,
+      "caption": "vibes only",
+      "transition_in": "dynamic",
+      "animation_note": "quick scale-bounce entrance"
+    },
+    {
+      "scene_id": "scene_04",
+      "image_filename": "DSC_6635.jpg",
+      "start_time_seconds": 7.2,
+      "duration_seconds": 1.8,
+      "caption": "let's gooo!",
+      "transition_in": "dynamic",
+      "animation_note": "quick scale-bounce entrance"
+    },
+    {
+      "scene_id": "scene_05",
+      "image_filename": "AHD_6020.jpg",
+      "start_time_seconds": 9.0,
+      "duration_seconds": 1.8,
+      "caption": "party mode: on",
+      "transition_in": "dynamic",
+      "animation_note": "quick scale-bounce entrance"
+    },
+    {
+      "scene_id": "scene_06",
+      "image_filename": "AHD_6157.jpg",
+      "start_time_seconds": 10.8,
+      "duration_seconds": 1.5,
+      "caption": "here for it",
+      "transition_in": "dynamic",
+      "animation_note": "quick scale-bounce entrance"
+    },
+    {
+      "scene_id": "scene_07",
+      "image_filename": "AHD_6163.jpg",
+      "start_time_seconds": 12.3,
+      "duration_seconds": 1.5,
+      "caption": "vibes only",
+      "transition_in": "dynamic",
+      "animation_note": "quick scale-bounce entrance"
+    },
+    {
+      "scene_id": "scene_08",
+      "image_filename": "AHD_6052.jpg",
+      "start_time_seconds": 13.8,
+      "duration_seconds": 1.5,
+      "caption": "let's gooo!",
+      "transition_in": "dynamic",
+      "animation_note": "quick scale-bounce entrance"
+    }
+  ],
+  "total_duration_seconds": 15.3,
+  "narrative_arc_note": "Opens on an establishing hero moment, moves through ritual/candid beats retrieved as 'upbeat' style context (4 guidance chunks used), and closes on the strongest hero image for a satisfying button on the arc."
+}

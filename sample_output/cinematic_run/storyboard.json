@@ -1,0 +1,61 @@
+{
+  "title": "Event Reel",
+  "scenes": [
+    {
+      "scene_id": "scene_00",
+      "image_filename": "DSC_6805.jpg",
+      "start_time_seconds": 0.0,
+      "duration_seconds": 5.4,
+      "caption": "forever begins here",
+      "transition_in": "crossfade",
+      "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+    },
+    {
+      "scene_id": "scene_01",
+      "image_filename": "DSC_6588.jpg",
+      "start_time_seconds": 5.4,
+      "duration_seconds": 5.4,
+      "caption": "a moment to remember",
+      "transition_in": "crossfade",
+      "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+    },
+    {
+      "scene_id": "scene_02",
+      "image_filename": "DSC_7254.jpg",
+      "start_time_seconds": 10.8,
+      "duration_seconds": 5.4,
+      "caption": "love, quietly",
+      "transition_in": "crossfade",
+      "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+    },
+    {
+      "scene_id": "scene_03",
+      "image_filename": "DSC_6701.jpg",
+      "start_time_seconds": 16.2,
+      "duration_seconds": 5.4,
+      "caption": "and so it begins",
+      "transition_in": "crossfade",
+      "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+    },
+    {
+      "scene_id": "scene_04",
+      "image_filename": "DSC_6635.jpg",
+      "start_time_seconds": 21.6,
+      "duration_seconds": 5.4,
+      "caption": "forever begins here",
+      "transition_in": "crossfade",
+      "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+    },
+    {
+      "scene_id": "scene_05",
+      "image_filename": "AHD_6020.jpg",
+      "start_time_seconds": 27.0,
+      "duration_seconds": 5.4,
+      "caption": "a moment to remember",
+      "transition_in": "crossfade",
+      "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+    }
+  ],
+  "total_duration_seconds": 32.4,
+  "narrative_arc_note": "Opens on an establishing hero moment, moves through ritual/candid beats retrieved as 'cinematic' style context (4 guidance chunks used), and closes on the strongest hero image for a satisfying button on the arc."
+}

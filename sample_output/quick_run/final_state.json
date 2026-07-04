@@ -1,0 +1,268 @@
+{
+  "image_dir": "./images",
+  "user_prompt": "Cinematic wedding reel, slow and emotional, warm tones, minimal text",
+  "video_intent": {
+    "pacing": "slow",
+    "visual_style": "cinematic",
+    "caption_tone": "emotional",
+    "transition_preference": "crossfade",
+    "target_duration_seconds": 35,
+    "reasoning": "Prompt emphasizes cinematic/emotional/wedding language -> slow pacing, crossfades, emotional captions."
+  },
+  "image_analyses": [
+    {
+      "filename": "AHD_6020.jpg",
+      "description": "Groom placing garland/ornament on bride's head, joyful",
+      "detected_moments": [
+        "ritual",
+        "ornament placement"
+      ],
+      "dominant_colors": [
+        "white",
+        "pink",
+        "gold"
+      ],
+      "composition_quality": 0.83,
+      "suggested_use": "hero"
+    },
+    {
+      "filename": "AHD_6052.jpg",
+      "description": "Groom tying payal on bride, both smiling, ceremonial stage",
+      "detected_moments": [
+        "ritual",
+        "candid smile"
+      ],
+      "dominant_colors": [
+        "white",
+        "pink"
+      ],
+      "composition_quality": 0.79,
+      "suggested_use": "b-roll"
+    },
+    {
+      "filename": "AHD_6157.jpg",
+      "description": "Ritual moment, bride smiling, groom performing rite near fire",
+      "detected_moments": [
+        "ritual",
+        "fire ceremony",
+        "candid smile"
+      ],
+      "dominant_colors": [
+        "pink",
+        "white"
+      ],
+      "composition_quality": 0.82,
+      "suggested_use": "b-roll"
+    },
+    {
+      "filename": "AHD_6160.jpg",
+      "description": "Close ritual detail shot, mangalsutra moment, bride looking down",
+      "detected_moments": [
+        "ritual",
+        "mangalsutra"
+      ],
+      "dominant_colors": [
+        "red",
+        "green"
+      ],
+      "composition_quality": 0.75,
+      "suggested_use": "transition"
+    },
+    {
+      "filename": "AHD_6163.jpg",
+      "description": "Ritual with fire (havan), bride and groom seated, family around",
+      "detected_moments": [
+        "ritual",
+        "fire ceremony"
+      ],
+      "dominant_colors": [
+        "pink",
+        "white",
+        "orange"
+      ],
+      "composition_quality": 0.8,
+      "suggested_use": "b-roll"
+    },
+    {
+      "filename": "AHD_6184.jpg",
+      "description": "Groom kneeling, ritual with kalash, bride seated smiling",
+      "detected_moments": [
+        "ritual",
+        "candid smile"
+      ],
+      "dominant_colors": [
+        "white",
+        "pink",
+        "green"
+      ],
+      "composition_quality": 0.78,
+      "suggested_use": "b-roll"
+    },
+    {
+      "filename": "DSC_6588.jpg",
+      "description": "Bride seated outdoors in golden hour light, playful pose",
+      "detected_moments": [
+        "bride portrait",
+        "golden hour"
+      ],
+      "dominant_colors": [
+        "red",
+        "teal"
+      ],
+      "composition_quality": 0.93,
+      "suggested_use": "hero"
+    },
+    {
+      "filename": "DSC_6635.jpg",
+      "description": "Bride looking over her shoulder, backlit garden portrait",
+      "detected_moments": [
+        "bride portrait",
+        "backlit"
+      ],
+      "dominant_colors": [
+        "red",
+        "teal",
+        "gold"
+      ],
+      "composition_quality": 0.88,
+      "suggested_use": "hero"
+    },
+    {
+      "filename": "DSC_6701.jpg",
+      "description": "Couple walking hand in hand in a garden, laughing",
+      "detected_moments": [
+        "couple walking",
+        "candid laugh"
+      ],
+      "dominant_colors": [
+        "green",
+        "red"
+      ],
+      "composition_quality": 0.9,
+      "suggested_use": "hero"
+    },
+    {
+      "filename": "DSC_6805.jpg",
+      "description": "Couple embracing softly, groom in red pagdi, intimate moment",
+      "detected_moments": [
+        "couple embrace",
+        "candid"
+      ],
+      "dominant_colors": [
+        "red",
+        "cream"
+      ],
+      "composition_quality": 0.95,
+      "suggested_use": "hero"
+    },
+    {
+      "filename": "DSC_7254.jpg",
+      "description": "Bride mid-ritual, close crop, candid smile, warm tones",
+      "detected_moments": [
+        "bride close-up",
+        "ritual",
+        "candid"
+      ],
+      "dominant_colors": [
+        "red",
+        "gold"
+      ],
+      "composition_quality": 0.92,
+      "suggested_use": "hero"
+    }
+  ],
+  "selected_images": [
+    "DSC_6805.jpg",
+    "DSC_6588.jpg",
+    "DSC_7254.jpg",
+    "DSC_6701.jpg",
+    "DSC_6635.jpg",
+    "AHD_6020.jpg"
+  ],
+  "storyboard": {
+    "title": "Event Reel",
+    "scenes": [
+      {
+        "scene_id": "scene_00",
+        "image_filename": "DSC_6805.jpg",
+        "start_time_seconds": 0.0,
+        "duration_seconds": 5.4,
+        "caption": "forever begins here",
+        "transition_in": "crossfade",
+        "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+      },
+      {
+        "scene_id": "scene_01",
+        "image_filename": "DSC_6588.jpg",
+        "start_time_seconds": 5.4,
+        "duration_seconds": 5.4,
+        "caption": "a moment to remember",
+        "transition_in": "crossfade",
+        "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+      },
+      {
+        "scene_id": "scene_02",
+        "image_filename": "DSC_7254.jpg",
+        "start_time_seconds": 10.8,
+        "duration_seconds": 5.4,
+        "caption": "love, quietly",
+        "transition_in": "crossfade",
+        "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+      },
+      {
+        "scene_id": "scene_03",
+        "image_filename": "DSC_6701.jpg",
+        "start_time_seconds": 16.2,
+        "duration_seconds": 5.4,
+        "caption": "and so it begins",
+        "transition_in": "crossfade",
+        "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+      },
+      {
+        "scene_id": "scene_04",
+        "image_filename": "DSC_6635.jpg",
+        "start_time_seconds": 21.6,
+        "duration_seconds": 5.4,
+        "caption": "forever begins here",
+        "transition_in": "crossfade",
+        "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+      },
+      {
+        "scene_id": "scene_05",
+        "image_filename": "AHD_6020.jpg",
+        "start_time_seconds": 27.0,
+        "duration_seconds": 5.4,
+        "caption": "a moment to remember",
+        "transition_in": "crossfade",
+        "animation_note": "slow Ken Burns zoom-in, 1.0 -> 1.08"
+      }
+    ],
+    "total_duration_seconds": 32.4,
+    "narrative_arc_note": "Opens on an establishing hero moment, moves through ritual/candid beats retrieved as 'cinematic' style context (4 guidance chunks used), and closes on the strongest hero image for a satisfying button on the arc."
+  },
+  "style_context": [
+    "Crossfade transitions only. No wipes, no flashy zooms between scenes. Transition duration roughly 15% of the shorter adjacent scene's length.",
+    "Cinematic wedding reels favor slow pacing: 3-5 seconds per scene, long holds on emotional close-ups, minimal cuts. Let moments breathe rather than rushing the sequence.",
+    "Warm, slightly desaturated color grade. Soft Ken Burns zooms (slow scale from 1.0 to 1.08 over the scene duration). Vignette at scene edges. Avoid hard cuts; use crossfades of 400-600ms.",
+    "Captions are sparse and emotional: short phrases like 'forever begins here', serif or elegant script font, fades in slowly, placed low-third, never more than one caption per scene."
+  ],
+  "remotion_script": "// @ts-nocheck\n  import React from 'react';\nimport {\n  AbsoluteFill,\n  Img,\n  Sequence,\n  staticFile,\n  useCurrentFrame,\n  interpolate,\n} from 'remotion';\n\nconst SceneWithKenBurns: React.FC<{\n  src: string;\n  durationInFrames: number;\n  children?: React.ReactNode;\n}> = ({src, durationInFrames, children}) => {\n  const frame = useCurrentFrame();\n  const scale = interpolate(frame, [0, durationInFrames], [1, 1.08], {\n    extrapolateRight: 'clamp',\n  });\n  return (\n    <AbsoluteFill>\n      <div style={{transform: `scale(${scale})`, width: '100%', height: '100%'}}>\n        <Img src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} />\n      </div>\n      {children}\n    </AbsoluteFill>\n  );\n};\n\nexport const EventReel: React.FC = () => {\n  return (\n    <AbsoluteFill style={{backgroundColor: 'black'}}>\n      \n  <Sequence from={0} durationInFrames={162} name=\"scene_00\">\n    <SceneWithKenBurns src={staticFile('images/DSC_6805.jpg')} durationInFrames={162}>\n      <AbsoluteFill style={{justifyContent: 'flex-end', padding: 48}}>\n        <h1 style={{color: 'white', fontSize: 56, fontFamily: 'sans-serif', textShadow: '0 2px 12px rgba(0,0,0,0.6)'}}>\n          forever begins here\n        </h1>\n      </AbsoluteFill>\n    </SceneWithKenBurns>\n  </Sequence>\n  <Sequence from={162} durationInFrames={162} name=\"scene_01\">\n    <SceneWithKenBurns src={staticFile('images/DSC_6588.jpg')} durationInFrames={162}>\n      <AbsoluteFill style={{justifyContent: 'flex-end', padding: 48}}>\n        <h1 style={{color: 'white', fontSize: 56, fontFamily: 'sans-serif', textShadow: '0 2px 12px rgba(0,0,0,0.6)'}}>\n          a moment to remember\n        </h1>\n      </AbsoluteFill>\n    </SceneWithKenBurns>\n  </Sequence>\n  <Sequence from={324} durationInFrames={162} name=\"scene_02\">\n    <SceneWithKenBurns src={staticFile('images/DSC_7254.jpg')} durationInFrames={162}>\n      <AbsoluteFill style={{justifyContent: 'flex-end', padding: 48}}>\n        <h1 style={{color: 'white', fontSize: 56, fontFamily: 'sans-serif', textShadow: '0 2px 12px rgba(0,0,0,0.6)'}}>\n          love, quietly\n        </h1>\n      </AbsoluteFill>\n    </SceneWithKenBurns>\n  </Sequence>\n  <Sequence from={486} durationInFrames={162} name=\"scene_03\">\n    <SceneWithKenBurns src={staticFile('images/DSC_6701.jpg')} durationInFrames={162}>\n      <AbsoluteFill style={{justifyContent: 'flex-end', padding: 48}}>\n        <h1 style={{color: 'white', fontSize: 56, fontFamily: 'sans-serif', textShadow: '0 2px 12px rgba(0,0,0,0.6)'}}>\n          and so it begins\n        </h1>\n      </AbsoluteFill>\n    </SceneWithKenBurns>\n  </Sequence>\n  <Sequence from={648} durationInFrames={162} name=\"scene_04\">\n    <SceneWithKenBurns src={staticFile('images/DSC_6635.jpg')} durationInFrames={162}>\n      <AbsoluteFill style={{justifyContent: 'flex-end', padding: 48}}>\n        <h1 style={{color: 'white', fontSize: 56, fontFamily: 'sans-serif', textShadow: '0 2px 12px rgba(0,0,0,0.6)'}}>\n          forever begins here\n        </h1>\n      </AbsoluteFill>\n    </SceneWithKenBurns>\n  </Sequence>\n  <Sequence from={810} durationInFrames={162} name=\"scene_05\">\n    <SceneWithKenBurns src={staticFile('images/AHD_6020.jpg')} durationInFrames={162}>\n      <AbsoluteFill style={{justifyContent: 'flex-end', padding: 48}}>\n        <h1 style={{color: 'white', fontSize: 56, fontFamily: 'sans-serif', textShadow: '0 2px 12px rgba(0,0,0,0.6)'}}>\n          a moment to remember\n        </h1>\n      </AbsoluteFill>\n    </SceneWithKenBurns>\n  </Sequence>\n    </AbsoluteFill>\n  );\n};\n\n// total composition length (frames): 1002\nexport const EVENT_REEL_DURATION_IN_FRAMES = 1002;\nexport const EVENT_REEL_FPS = 30;\n",
+  "remotion_api_context": [
+    "// AbsoluteFill layers a caption over the image.\nimport {AbsoluteFill} from 'remotion';\n<AbsoluteFill>\n  <Img ... />\n  <AbsoluteFill style={{justifyContent: 'flex-end', padding: 40}}>\n    <h1 style={{color: 'white', fontSize: 48}}>{caption}</h1>\n  </AbsoluteFill>\n</AbsoluteFill>",
+    "// Ken Burns slow zoom using interpolate + useCurrentFrame.\nimport {useCurrentFrame, interpolate} from 'remotion';\nconst frame = useCurrentFrame();\nconst scale = interpolate(frame, [0, durationInFrames], [1, 1.08], {extrapolateRight: 'clamp'});\n<div style={{transform: `scale(${scale})`}}><Img .../></div>",
+    "// Sequence places a child at a specific frame offset and duration.\nimport {Sequence} from 'remotion';\n<Sequence from={30} durationInFrames={90}>\n  <MyScene />\n</Sequence>"
+  ],
+  "compile_result": {
+    "success": true,
+    "errors": [],
+    "attempted_fix_summary": null
+  },
+  "retry_count": 0,
+  "last_error_context": null,
+  "render_result": {
+    "success": false,
+    "output_path": null,
+    "message": "Render skipped by default (FOTOOWL_ATTEMPT_RENDER not set). Script written to ./remotion\\src\\EventReel.tsx and is ready to render with: `npx remotion render src/index.ts EventReel out/event-reel.mp4` from the ./remotion directory once `npm install` has been run there."
+  },
+  "pipeline_status": "success_no_render"
+}

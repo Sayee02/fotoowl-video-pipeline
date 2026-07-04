@@ -1,0 +1,28 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	intent_parser(intent_parser)
+	image_analyser(image_analyser)
+	storyboard_writer(storyboard_writer)
+	script_generator(script_generator)
+	compiler_fixer(compiler_fixer)
+	renderer(renderer)
+	report_failure(report_failure)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> intent_parser;
+	compiler_fixer -.-> renderer;
+	compiler_fixer -.-> report_failure;
+	compiler_fixer -.-> script_generator;
+	image_analyser --> storyboard_writer;
+	intent_parser --> image_analyser;
+	script_generator --> compiler_fixer;
+	storyboard_writer --> script_generator;
+	renderer --> __end__;
+	report_failure --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
